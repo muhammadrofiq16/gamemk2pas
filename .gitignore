@@ -1,0 +1,59 @@
+# This .gitignore file is configured for Unity projects.
+# Place this file in the root of your Unity project.
+
+# Unity Folders to Ignore
+/[L|l]ibrary/
+/[T|t]emp/
+/[O|o]bj/
+/[B|b]uild/
+/[B|b]uilds/
+/[L|l]ogs/
+/[U|u]serSettings/
+
+# Memory Dumps & Profiler files
+*MemoryProfiler*
+
+# Asset Store Tools
+/[A|a]ssets/AssetStoreTools*
+
+# IDE specific files and folders
+.vs/
+.idea/
+.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# Unity3D generated meta files (excluding critical asset metas)
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Crashlytics generated file
+crashlytics-build.properties
+
+# Packed Addressables
+/[A|a]ssets/[A|a]ddressable[A|a]ssets[D|d]ata/*/[L|l]ayout.bin
+/[A|a]ssets/[A|a]ddressable[A|a]ssets[D|d]ata/*/[C|c]ontentState.bin
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

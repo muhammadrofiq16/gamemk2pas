@@ -1,0 +1,1588 @@
+fileFormatVersion: 2
+guid: ed2e354c956229446b143536bb573bd7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5660348324057012914
+    second: mario-sprites_0
+  - first:
+      213: -5422581767645355753
+    second: mario-sprites_1
+  - first:
+      213: 5679867497680482048
+    second: mario-sprites_2
+  - first:
+      213: 5275147715841440291
+    second: mario-sprites_3
+  - first:
+      213: -7670918745650894808
+    second: mario-sprites_4
+  - first:
+      213: 2987857995264325845
+    second: mario-sprites_5
+  - first:
+      213: -1714889426873103005
+    second: mario-sprites_6
+  - first:
+      213: 5395080904062774489
+    second: mario-sprites_7
+  - first:
+      213: -3530165219525697859
+    second: mario-sprites_8
+  - first:
+      213: -414759775024097221
+    second: mario-sprites_9
+  - first:
+      213: -5659679966363973628
+    second: mario-sprites_10
+  - first:
+      213: -8726945969080527724
+    second: mario-sprites_11
+  - first:
+      213: -6886307767880770292
+    second: mario-sprites_12
+  - first:
+      213: -5390689737959743455
+    second: mario-sprites_13
+  - first:
+      213: -5049493309195076968
+    second: mario-sprites_14
+  - first:
+      213: 6938829907471416939
+    second: mario-sprites_15
+  - first:
+      213: -6270971810402297338
+    second: mario-sprites_16
+  - first:
+      213: 8629670025521967658
+    second: mario-sprites_17
+  - first:
+      213: -830616312389115181
+    second: mario-sprites_18
+  - first:
+      213: 4251868169695919371
+    second: mario-sprites_19
+  - first:
+      213: -6425680670276476348
+    second: mario-sprites_20
+  - first:
+      213: 3090939859286495068
+    second: mario-sprites_21
+  - first:
+      213: 9211521417853725574
+    second: mario-sprites_22
+  - first:
+      213: 4304668160747973108
+    second: mario-sprites_23
+  - first:
+      213: -2520326107009272010
+    second: mario-sprites_24
+  - first:
+      213: 2419485988869913670
+    second: mario-sprites_25
+  - first:
+      213: 8967421701099552761
+    second: mario-sprites_26
+  - first:
+      213: 7458954940666046040
+    second: mario-sprites_27
+  - first:
+      213: -422730844935720776
+    second: mario-sprites_28
+  - first:
+      213: 70765627497446964
+    second: mario-sprites_29
+  - first:
+      213: -7966833468454710264
+    second: mario-sprites_30
+  - first:
+      213: 8348250630554179821
+    second: mario-sprites_31
+  - first:
+      213: 3306641684508747058
+    second: mario-sprites_32
+  - first:
+      213: 2494074106668172093
+    second: mario-sprites_33
+  - first:
+      213: -6015746698069847538
+    second: mario-sprites_34
+  - first:
+      213: -2167272339084344987
+    second: mario-sprites_35
+  - first:
+      213: 8872212227448777506
+    second: mario-sprites_36
+  - first:
+      213: -103995399553155988
+    second: mario-sprites_37
+  - first:
+      213: 8946306506201424370
+    second: mario-sprites_38
+  - first:
+      213: -2341978082554038396
+    second: mario-sprites_39
+  - first:
+      213: -7001171091930679803
+    second: mario-sprites_40
+  - first:
+      213: 5589065325647306467
+    second: mario-sprites_41
+  - first:
+      213: 3651220067460780616
+    second: mario-sprites_42
+  - first:
+      213: -6677886978875117477
+    second: mario-sprites_43
+  - first:
+      213: 8492823418847561845
+    second: mario-sprites_44
+  - first:
+      213: 1582061227975286070
+    second: mario-sprites_45
+  - first:
+      213: 3889229398878702797
+    second: mario-sprites_46
+  - first:
+      213: -3515447867708824439
+    second: mario-sprites_47
+  - first:
+      213: -1455209173481813788
+    second: mario-sprites_48
+  - first:
+      213: -3356670347933863517
+    second: mario-sprites_49
+  - first:
+      213: 2251372419206329916
+    second: mario-sprites_50
+  - first:
+      213: -3639963923243354415
+    second: mario-sprites_51
+  - first:
+      213: -876513243373709337
+    second: mario-sprites_52
+  - first:
+      213: 2063286700690359219
+    second: mario-sprites_53
+  - first:
+      213: 4397081706300839875
+    second: mario-sprites_54
+  - first:
+      213: 7833317389528758589
+    second: mario-sprites_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mario-sprites_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 294
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e45aa9760376271b0800000000000000
+      internalID: -5660348324057012914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_1
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 296
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7112df5cc9e1fb4b0800000000000000
+      internalID: -5422581767645355753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 294
+        width: 64
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f288a5561f2de40800000000000000
+      internalID: 5679867497680482048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_3
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 294
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a317c06e6153940800000000000000
+      internalID: 5275147715841440291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_4
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 294
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828e7980b0c6b8590800000000000000
+      internalID: -7670918745650894808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_5
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 294
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d87a0f2401077920800000000000000
+      internalID: 2987857995264325845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_6
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 294
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36dc722f62d7338e0800000000000000
+      internalID: -1714889426873103005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_7
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 294
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dca7257f7d2fda40800000000000000
+      internalID: 5395080904062774489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_8
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 296
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe5bbbbf65520fc0800000000000000
+      internalID: -3530165219525697859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_9
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 294
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38519e9e2a7e3af0800000000000000
+      internalID: -414759775024097221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_10
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 294
+        width: 62
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4080b7e8e07c471b0800000000000000
+      internalID: -5659679966363973628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_11
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 293
+        width: 64
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4949de2e0e8a3e680800000000000000
+      internalID: -8726945969080527724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_12
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 259
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d1471029bee60a0800000000000000
+      internalID: -6886307767880770292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_13
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 259
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120e0929e3c6035b0800000000000000
+      internalID: -5390689737959743455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_14
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 259
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a37b1b6989ce9b0800000000000000
+      internalID: -5049493309195076968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_15
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 259
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6eb0bf890dab4060800000000000000
+      internalID: 6938829907471416939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_16
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 259
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a9b7c0d5809f8a0800000000000000
+      internalID: -6270971810402297338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_17
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 259
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22b2109a2fb2c770800000000000000
+      internalID: 8629670025521967658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_18
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 265
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2e66b5dde0974f0800000000000000
+      internalID: -830616312389115181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_19
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 192
+        width: 30
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0df38ea29ba10b30800000000000000
+      internalID: 4251868169695919371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_20
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 192
+        width: 224
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442a310a97563d6a0800000000000000
+      internalID: -6425680670276476348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_21
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 124
+        width: 224
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f0edeec6935ea20800000000000000
+      internalID: 3090939859286495068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_22
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 192
+        width: 30
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68be210cce5e5df70800000000000000
+      internalID: 9211521417853725574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_23
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 192
+        width: 128
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9215592e04dbb30800000000000000
+      internalID: 4304668160747973108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_24
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 192
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637b19942c0060dd0800000000000000
+      internalID: -2520326107009272010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_25
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 192
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c30a910bdb39120800000000000000
+      internalID: 2419485988869913670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_26
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 192
+        width: 126
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fffa25968ea27c70800000000000000
+      internalID: 8967421701099552761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_27
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 130
+        width: 30
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8566b02dff7838760800000000000000
+      internalID: 7458954940666046040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_28
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 124
+        width: 30
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b071084988222af0800000000000000
+      internalID: -422730844935720776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_29
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 130
+        width: 129
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43efa4996f86bf000800000000000000
+      internalID: 70765627497446964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_30
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 130
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8045018ab2f107190800000000000000
+      internalID: -7966833468454710264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_31
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 130
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8dc12b7b1fad370800000000000000
+      internalID: 8348250630554179821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_32
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 130
+        width: 32
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235a4acb71d83ed20800000000000000
+      internalID: 3306641684508747058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_33
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 130
+        width: 32
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d33c4739f2bbc9220800000000000000
+      internalID: 2494074106668172093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_34
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 130
+        width: 64
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0251da3046c38ca0800000000000000
+      internalID: -6015746698069847538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_35
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 76
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56109515a4d4ce1e0800000000000000
+      internalID: -2167272339084344987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_36
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 78
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22b26fc830e602b70800000000000000
+      internalID: 8872212227448777506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_37
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 76
+        width: 64
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6cfb5f2cb88e8ef0800000000000000
+      internalID: -103995399553155988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_38
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 76
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f1e6e92e5aa72c70800000000000000
+      internalID: 8946306506201424370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_39
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 76
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487bd9d975f9f7fd0800000000000000
+      internalID: -2341978082554038396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_40
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 76
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 506fcb55cf7d6de90800000000000000
+      internalID: -7001171091930679803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_41
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 76
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee19a13d49509d40800000000000000
+      internalID: 5589065325647306467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_42
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 76
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84217cd6e4dbba230800000000000000
+      internalID: 3651220067460780616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_43
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 78
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5031f57c216353a0800000000000000
+      internalID: -6677886978875117477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_44
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 76
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578078c07e19cd570800000000000000
+      internalID: 8492823418847561845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_45
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 76
+        width: 62
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d92620e4c94f510800000000000000
+      internalID: 1582061227975286070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_46
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 75
+        width: 64
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcccb22488159f530800000000000000
+      internalID: 3889229398878702797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_47
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 4
+        width: 30
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984afca3ace963fc0800000000000000
+      internalID: -3515447867708824439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_48
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 4
+        width: 224
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e80abc77fe0ecbe0800000000000000
+      internalID: -1455209173481813788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_49
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 0
+        width: 10
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a1b05b5a16ba61d0800000000000000
+      internalID: -3356670347933863517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_50
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 0
+        width: 10
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36b7e7794b7e3f10800000000000000
+      internalID: 2251372419206329916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_51
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 4
+        width: 30
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6b7dfd8104c7dc0800000000000000
+      internalID: -3639963923243354415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_52
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 4
+        width: 128
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7d8cf59dff5d3f0800000000000000
+      internalID: -876513243373709337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_53
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 4
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3cf60925442ac10800000000000000
+      internalID: 2063286700690359219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_54
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 4
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c71e60e382950d30800000000000000
+      internalID: 4397081706300839875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mario-sprites_55
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 4
+        width: 126
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3970cfb9a885bc60800000000000000
+      internalID: 7833317389528758589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d8ec709281577264c8d818995b8e5849
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      mario-sprites_0: -5660348324057012914
+      mario-sprites_1: -5422581767645355753
+      mario-sprites_10: -5659679966363973628
+      mario-sprites_11: -8726945969080527724
+      mario-sprites_12: -6886307767880770292
+      mario-sprites_13: -5390689737959743455
+      mario-sprites_14: -5049493309195076968
+      mario-sprites_15: 6938829907471416939
+      mario-sprites_16: -6270971810402297338
+      mario-sprites_17: 8629670025521967658
+      mario-sprites_18: -830616312389115181
+      mario-sprites_19: 4251868169695919371
+      mario-sprites_2: 5679867497680482048
+      mario-sprites_20: -6425680670276476348
+      mario-sprites_21: 3090939859286495068
+      mario-sprites_22: 9211521417853725574
+      mario-sprites_23: 4304668160747973108
+      mario-sprites_24: -2520326107009272010
+      mario-sprites_25: 2419485988869913670
+      mario-sprites_26: 8967421701099552761
+      mario-sprites_27: 7458954940666046040
+      mario-sprites_28: -422730844935720776
+      mario-sprites_29: 70765627497446964
+      mario-sprites_3: 5275147715841440291
+      mario-sprites_30: -7966833468454710264
+      mario-sprites_31: 8348250630554179821
+      mario-sprites_32: 3306641684508747058
+      mario-sprites_33: 2494074106668172093
+      mario-sprites_34: -6015746698069847538
+      mario-sprites_35: -2167272339084344987
+      mario-sprites_36: 8872212227448777506
+      mario-sprites_37: -103995399553155988
+      mario-sprites_38: 8946306506201424370
+      mario-sprites_39: -2341978082554038396
+      mario-sprites_4: -7670918745650894808
+      mario-sprites_40: -7001171091930679803
+      mario-sprites_41: 5589065325647306467
+      mario-sprites_42: 3651220067460780616
+      mario-sprites_43: -6677886978875117477
+      mario-sprites_44: 8492823418847561845
+      mario-sprites_45: 1582061227975286070
+      mario-sprites_46: 3889229398878702797
+      mario-sprites_47: -3515447867708824439
+      mario-sprites_48: -1455209173481813788
+      mario-sprites_49: -3356670347933863517
+      mario-sprites_5: 2987857995264325845
+      mario-sprites_50: 2251372419206329916
+      mario-sprites_51: -3639963923243354415
+      mario-sprites_52: -876513243373709337
+      mario-sprites_53: 2063286700690359219
+      mario-sprites_54: 4397081706300839875
+      mario-sprites_55: 7833317389528758589
+      mario-sprites_6: -1714889426873103005
+      mario-sprites_7: 5395080904062774489
+      mario-sprites_8: -3530165219525697859
+      mario-sprites_9: -414759775024097221
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
